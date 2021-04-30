@@ -1,10 +1,10 @@
-Welcome to the BUILD2LEARN-TOOLKIT wiki!
+## Welcome to the BUILD2LEARN-TOOLKIT wiki!
 
-Toolkit application in python
+## Toolkit application in python
 
-**it contains**
+__It Contains__
 
-#TOOLS#  
+**TOOLS**  
 1.Youtube Video Downloader
 
 2.Music Player
@@ -19,13 +19,13 @@ Toolkit application in python
 
 7.NotePad
 
-#GAMES#
+**GAMES**
 1.Tic Tac Toe
 
 2.Colour Game
 
 
-#Modules Used In Code#
+**Modules Used In Code**
 1.PySimpleGUI
 
 2.Tkinter
@@ -42,7 +42,7 @@ Toolkit application in python
   
 8.Os
 
-#Module Used To Convert Python File To Executable File# 
+**Module Used To Convert Python File To Executable File**
 
 1.Pyinstaller
 
